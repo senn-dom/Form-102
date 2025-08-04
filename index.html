@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body style="background-color: beige; color: black;">
+   <table>
+        <tr>
+            <td>
+               <img src="Thumbsup.png" alt="Thumbsup" width="100" height="100"> 
+            </td>
+            <td>
+                <h1>Personal Information</h1>
+                <p>Tell us something about you!</p>
+            </td>
+        </tr>
+   </table>
+   <hr>
+    <table>
+        <tr>
+            <td>
+                <label for="fullname">Full Name:</label> 
+                <input type="text" name="fullname" id="fullname" placeholder="Surname, First name M.I." autocomplete="on">
+            </td>
+            <td rowspan="2">
+                <label for="motto">Motto in life:</label>
+                <textarea type="text" name="motto" id="motto" rows="4" cols="40"></textarea>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <label for="contact">Contact No.:</label>
+                <input type="text" name="contact" id="contact" placeholder="Cellphone Number" autocomplete="on">
+            </td>
+        </tr>
+    </table>
+    <fieldset>
+        <legend>Address</legend>
+        <label for="fulladdress">Full Address:</label>
+        <input type="text" name="fulladdress" id="fulladdress" placeholder="Optional" autocomplete="on">
+        <br>
+        <label for="city">City:</label>
+        <input type="text" name="city" id="city" placeholder="Ex. Cavite" autocomplete="on">
+        <br>
+        <label for="zipcode">ZIP code:</label>
+        <input type="text" 10ame="zipcode" id="zipcode" placeholder="Ex. 4100">
+    </fieldset>
+    <table>
+        <tr>
+            <td>
+                <label for="nickname">What do you want us to call you?</label><br>
+                <input type="text" name="nickname" id="nickname" placeholder="Nickname">
+            </td>
+            <td>
+                <label for="sex">Sex:</label>
+                <select name="sex" id="sex">
+                <option value="male">Male</option>
+                <option value="female">Female</option>
+            </select>
+            </td>
+        </tr>
+    </table>
+    
+    <br>
+    <br>
+    <button type="button" onclick="alert('Thank you for sharing! You information is safe with us :)')">Submit</button>
+</body>
+</html>
